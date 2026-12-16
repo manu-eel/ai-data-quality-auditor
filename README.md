@@ -22,8 +22,10 @@ Tech Stack
 
 Project Structure
 
-Show Code
-Download diagram SVG
+├── app.py              # Multimodal extraction, QA rules engine, and Gradio dashboard
+├── sample_data.py      # Synthetic dataset generator (wildlife logs, invoices, staff records)
+├── requirements.txt    # Python dependencies
+└── README.md           # Project documentation
 
 Run Locally or Deploy on Render
 
